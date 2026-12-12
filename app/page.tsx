@@ -60,7 +60,7 @@ const handleSend = async () => {
   }
 
  const races: Race[] = [
-  { name: "Portonovi New Year's Run", date: "2027-01-02", displayDate: "11 Jan 2026", location: "Porto novi, HN", type: "road", distance: "Kids / 5k", link: "https://live.3hercegnovi.me/event/NY27/register" },
+  { name: "Portonovi New Year's Run", date: "2027-01-02", displayDate: "11 Jan 2027", location: "Porto novi, HN", type: "road", distance: "Kids / 5k", link: "https://live.3hercegnovi.me/event/NY27/register" },
 
 { name: "Kapetanov Trail", date: "2026-01-17", displayDate: "17 Jan 2026", location: "Kumbor, HN", type: "trail", distance: "8K", link: "https://live.3hercegnovi.me/event/CPT26/register" },
 

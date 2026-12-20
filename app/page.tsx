@@ -62,13 +62,13 @@ const handleSend = async () => {
   }
 
  const races: Race[] = [
-  { name: "Kapetanov Trail", date: "2026-01-17", displayDate: "17 Jan 2026", location: "Kumbor, HN", type: "trail", distance: "8K", link: "https://live.3hercegnovi.me/event/CPT26/register" },
+  { name: "Kapetanov Trail", date: "2027-01-17", displayDate: "17 Jan 2027", location: "Kumbor, HN", type: "trail", distance: "8K", link: "https://live.3hercegnovi.me/event/CPT27/register" },
 
   { name: "Podgorička Desetka", date: "2026-01-25", displayDate: "25 Jan 2026", location: "Podgorica", type: "road", distance: "10K", link: "https://live.3hercegnovi.me/event/PD26/register" },
 
-  { name: "LoveRun Podgorica", date: "2026-02-14", displayDate: "14 Feb 2026", location: "Podgorica", type: "road", distance: "5K", link: "https://myloverun.eu/podgorica" },
+  { name: "LoveRun Podgorica", date: "2027-02-7", displayDate: "7 Feb 2026", location: "Podgorica", type: "road", distance: "5K / 10K", link: "https://live.3hercegnovi.me/event/LR27/register" },
 
-  { name: "Durmitor Winter Run", date: "2026-02-28", displayDate: "28 Feb 2026", location: "Žabljak", type: "trail", distance: "11K", link: "https://durmitorsky.run/course/winter-race" },
+  { name: "Durmitor Winter Run", date: "2027-02-27", displayDate: "27 Feb 2027", location: "Žabljak", type: "trail", distance: "11K", link: "https://durmitorsky.run/course/winter-race" },
 
   { name: "Ultra-maraton Montenegro 2026", date: "2026-03-29", displayDate: "29 Mar 2026", location: "Podgorica", type: "ultra", distance: "3K / 5K / 10K / 21K / 50K", link: "https://live.3hercegnovi.me/event/PUM26/register" },
 

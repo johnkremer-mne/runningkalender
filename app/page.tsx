@@ -14,8 +14,10 @@ type Race = {
 
 export default function Home() {
   const [search, setSearch] = useState("")
-  const [filter, setFilter] =
-    useState<"all" | "road" | "trail" | "ultra" | "multi-stage-trail">("all")
+ const [filter, setFilter] =
+  useState<"all" | "road" | "trail" | "ultra" | "multi-stage-trail">("all")
+
+const [distanceFilter, setDistanceFilter] = useState("all")
   const [lang, setLang] = useState<"en" | "rs">("en")
   const [message, setMessage] = useState("")
 
@@ -160,11 +162,37 @@ const badgeColor = (type: string) => {
     return `In ${days} days`
   }
 
-  const filtered = races
-    .filter(r => r.name.toLowerCase().includes(search.toLowerCase()))
-    .filter(r => filter === "all" || r.type === filter)
-    .sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime())
+const filtered = races
+  .filter(r => r.name.toLowerCase().includes(search.toLowerCase()))
+  .filter(r => filter === "all" || r.type === filter)
+.filter(r => {
+  if (distanceFilter === "all") return true
 
+  const distances = (r.distance || "").match(/\d+(?:\.\d+)?\s*k/gi) || []
+  const kmValues = distances.map(d => parseFloat(d))
+
+  if (distanceFilter === "ultra") {
+    return (
+      r.type === "ultra" ||
+      r.type === "multi-stage-trail" ||
+      kmValues.some(km => km > 45) ||
+      (r.distance || "").toLowerCase().includes("backyard")
+    )
+  }
+
+  const target = Number(distanceFilter.replace("k", ""))
+
+  return kmValues.some(km => {
+    if (target === 5) return km > 0 && km <= 5
+    if (target === 10) return km > 5 && km <= 10
+    if (target === 15) return km > 10 && km <= 15
+    if (target === 21) return km > 15 && km <= 21
+    if (target === 30) return km > 21 && km <= 30
+    if (target === 42) return km > 30 && km <= 45
+    return false
+  })
+})
+  .sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime())
   const upcomingAll = filtered.filter(r => {
     const d = new Date(r.date)
     d.setHours(0,0,0,0)
@@ -331,14 +359,43 @@ return (
           style={{ width: "100%", padding: 10, marginTop: 20 }}
         />
 
-        <div style={{ textAlign: "right", marginTop: 10 }}>
-          <select value={filter} onChange={e => setFilter(e.target.value as any)}>
-            <option value="all">{langPack.all}</option>
-            <option value="road">{langPack.road}</option>
-            <option value="trail">{langPack.trail}</option>
-            <option value="ultra">{langPack.ultra}</option>
-          </select>
-        </div>
+<div style={{
+  display: "flex",
+  justifyContent: "center",
+  gap: 10,
+  marginTop: 15,
+  flexWrap: "wrap"
+}}>
+
+  {/* RACE TYPE FILTER */}
+  <select
+    value={filter}
+    onChange={e => setFilter(e.target.value as any)}
+    style={{ padding: 10, borderRadius: 8 }}
+  >
+    <option value="all">All types</option>
+    <option value="road">Road</option>
+    <option value="trail">Trail</option>
+    <option value="ultra">Ultra</option>
+  </select>
+
+  {/* DISTANCE FILTER */}
+  <select
+    value={distanceFilter}
+    onChange={e => setDistanceFilter(e.target.value)}
+    style={{ padding: 10, borderRadius: 8 }}
+  >
+<option value="all">All distances</option>
+<option value="5k">5K (0–5 km)</option>
+<option value="10k">10K (5–10 km)</option>
+<option value="15k">15K (10–15 km)</option>
+<option value="21k">21K (15–21 km)</option>
+<option value="30k">30K (21–30 km)</option>
+<option value="42k">42K (30–45 km)</option>
+<option value="ultra">50K+ (45+ km)</option>
+  </select>
+
+</div>
 
         {renderSection(langPack.upcoming, groupByMonth(upcoming))}
 

@@ -74,11 +74,11 @@ const handleSend = async () => {
 
   { name: "Riverside Run", date: "2026-04-05", displayDate: "5 Apr 2026", location: "Danilovgrad", type: "road", distance: "21K", link: "https://live.3hercegnovi.me/event/DG26/register" },
 
-  { name: "Ostrog Half Marathon", date: "2026-04-11", displayDate: "11 Apr 2026", location: "Nikšić", type: "road", distance: "21K", link: "https://ostroskipolumaraton.com/" },
+  { name: "Ostrog Half Marathon", date: "2027-04-11", displayDate: "11 Apr 2027", location: "Nikšić", type: "road", distance: "21K", link: "https://ostroskipolumaraton.com/" },
 
   { name: "BU2 Island Mini Trail", date: "2026-04-19", displayDate: "19 Apr 2026", location: "Budva", type: "trail", distance: "2.88K / 5.8K", link: "https://budva3.me/bu2-island-mini-trail-2026/" },
 
-  { name: "Boka Bay Trail", date: "2026-04-25", displayDate: "25–26 Apr 2026", location: "Kotor", type: "trail", distance: "7K / 17K / 33K / 60K / 83K", link: "https://www.bokabaytrail.com" },
+  { name: "Boka Bay Trail", date: "2027-04-24", displayDate: "24–25 Apr 2026", location: "Kotor", type: "trail", distance: "7.5K / 16K / 34K / 60K / 83K", link: "https://www.bokabaytrail.com" },
 
   { name: "Last One Standing", date: "2026-05-09", displayDate: "9 May 2026", location: "Podgorica", type: "ultra", distance: "Backyard", link: "https://lastonestanding.run/" },
 
@@ -128,7 +128,7 @@ const handleSend = async () => {
 
   { name: "Festive Run 2026", date: "2026-12-06", displayDate: "6 Dec 2026", location: "Luštica Bay, Tivat", type: "road", distance: "Kids / 5K", link: "https://live.3hercegnovi.me/event/FR26/register" },
 
-  { name: "Boka Marathon", date: "2026-12-12", displayDate: "12–13 Dec 2026", location: "Tivat–Kotor", type: "road", distance: "5K / 10K / 21K / 42K", link: "https://bokamarathon.com/" },
+  { name: "Boka Marathon", date: "2027-11-12", displayDate: "11–12 Dec 2027", location: "Tivat–Kotor", type: "road", distance: "5K / 10K / 21K / 42K", link: "https://bokamarathon.com/" },
 
   { name: "Podgorica Liberation Race", date: "2026-12-18", displayDate: "18 Dec 2026", location: "Podgorica", type: "road", distance: "3K / 5K", link: "https://sport.podgorica.me/decembar-u-podgorici-jos-jednom-u-znaku-sporta/" },
 

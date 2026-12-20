@@ -333,8 +333,8 @@ return (
   {langPack.next}
 </h2>
 <h2 style={{ fontWeight: 700 }}>{nextRace.name}</h2>
-<div>📍 {nextRace.location}</div>
 <div>📅 {nextRace.displayDate || new Date(nextRace.date).toLocaleDateString("en-GB")}</div>
+<div>📍 {nextRace.location}</div>
 <div>📏 {nextRace.distance || "TBA"}</div>
 <div>⏳ {getCountdown(nextRace.date)}</div>
               

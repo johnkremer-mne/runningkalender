@@ -66,7 +66,7 @@ const handleSend = async () => {
 
   { name: "Podgorička Desetka", date: "2026-01-25", displayDate: "25 Jan 2026", location: "Podgorica", type: "road", distance: "10K", link: "https://live.3hercegnovi.me/event/PD26/register" },
 
-  { name: "LoveRun Podgorica", date: "2027-02-7", displayDate: "7 Feb 2026", location: "Podgorica", type: "road", distance: "5K / 10K", link: "https://live.3hercegnovi.me/event/LR27/register" },
+  { name: "LoveRun Podgorica", date: "2027-02-7", displayDate: "7 Feb 2027", location: "Podgorica", type: "road", distance: "5K / 10K", link: "https://live.3hercegnovi.me/event/LR27/register" },
 
   { name: "Durmitor Winter Run", date: "2027-02-27", displayDate: "27 Feb 2027", location: "Žabljak", type: "trail", distance: "11K", link: "https://durmitorsky.run/course/winter-race" },
 
@@ -78,7 +78,7 @@ const handleSend = async () => {
 
   { name: "BU2 Island Mini Trail", date: "2026-04-19", displayDate: "19 Apr 2026", location: "Budva", type: "trail", distance: "2.88K / 5.8K", link: "https://budva3.me/bu2-island-mini-trail-2026/" },
 
-  { name: "Boka Bay Trail", date: "2027-04-24", displayDate: "24–25 Apr 2026", location: "Kotor", type: "trail", distance: "7.5K / 16K / 34K / 60K / 83K", link: "https://www.bokabaytrail.com" },
+  { name: "Boka Bay Trail", date: "2027-04-24", displayDate: "24–25 Apr 2027", location: "Kotor", type: "trail", distance: "7.5K / 16K / 34K / 60K / 83K", link: "https://www.bokabaytrail.com" },
 
   { name: "Last One Standing", date: "2026-05-09", displayDate: "9 May 2026", location: "Podgorica", type: "ultra", distance: "Backyard", link: "https://lastonestanding.run/" },
 

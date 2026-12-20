@@ -259,8 +259,8 @@ const upcoming = nextRace
                   }}
                 >
                   <div style={{ fontWeight: 700 }}>{race.name}</div>
-                  <div>📍 {race.location}</div>
                   <div>📅 {race.displayDate || new Date(race.date).toLocaleDateString("en-GB")}</div>
+                  <div>📍 {race.location}</div>
                   <div>📏 {race.distance || "TBA"}</div>
 
                   <div style={{

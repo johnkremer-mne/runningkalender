@@ -20,7 +20,7 @@ export default function Home() {
 const [distanceFilter, setDistanceFilter] = useState("all")
   const [lang, setLang] = useState<"en" | "rs">("en")
   const [message, setMessage] = useState("")
-
+const [selectedRace, setSelectedRace] = useState<Race | null>(null)
 const handleSend = async () => {
   await fetch("https://formspree.io/f/xrejbqyk", {
     method: "POST",
@@ -237,7 +237,11 @@ const upcoming = nextRace
 
           <div style={{ display: "grid", gap: 14 }}>
             {races.map((race, i) => (
-              <a key={i} href={race.link || "#"} target="_blank" style={{ textDecoration: "none", color: "inherit" }}>
+ <div
+  key={i}
+  onClick={() => setSelectedRace(race)}
+  style={{ cursor: "pointer" }}
+>
                 <div
                   style={{
                     background: "white",
@@ -275,7 +279,7 @@ const upcoming = nextRace
                     {race.type}
                   </div>
                 </div>
-              </a>
+            </div>
             ))}
           </div>
         </div>
@@ -315,7 +319,10 @@ return (
 </h1>
 
         {nextRace && (
-          <a href={nextRace.link || "#"} target="_blank">
+  <div
+  onClick={() => setSelectedRace(nextRace)}
+  style={{ cursor: "pointer" }}
+>
             <div style={{
               background: "linear-gradient(135deg,#ff4d4d,#ff7a00)",
               color: "black",
@@ -344,7 +351,7 @@ return (
                 {nextRace.type}
               </div>
             </div>
-          </a>
+          </div>
         )}
 
         <input
@@ -491,7 +498,94 @@ return (
   </p>
 </div>
       </div>
-       </div>
+    </div>
+
+    {selectedRace && (
+      <div
+        onClick={() => setSelectedRace(null)}
+        style={{
+          position: "fixed",
+          inset: 0,
+          background: "rgba(0,0,0,0.65)",
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          zIndex: 1000,
+          padding: 20
+        }}
+      >
+        <div
+          onClick={(e) => e.stopPropagation()}
+          style={{
+            background: "white",
+            borderRadius: 18,
+            padding: 30,
+            maxWidth: 500,
+            width: "100%",
+            textAlign: "center",
+            position: "relative",
+            boxShadow: "0 10px 40px rgba(0,0,0,0.25)"
+          }}
+        >
+          <button
+            onClick={() => setSelectedRace(null)}
+            style={{
+              position: "absolute",
+              top: 12,
+              right: 15,
+              border: "none",
+              background: "none",
+              fontSize: 26,
+              cursor: "pointer"
+            }}
+          >
+            ×
+          </button>
+
+          <h2 style={{ fontSize: 26, marginBottom: 20 }}>
+            {selectedRace.name}
+          </h2>
+
+          <p>📅 {selectedRace.displayDate || new Date(selectedRace.date).toLocaleDateString("en-GB")}</p>
+          <p>📍 {selectedRace.location}</p>
+          <p>📏 {selectedRace.distance || "TBA"}</p>
+
+          <div
+            style={{
+              display: "inline-block",
+              marginTop: 10,
+              padding: "5px 12px",
+              borderRadius: 999,
+              background: badgeColor(selectedRace.type),
+              color: "white",
+              fontSize: 12
+            }}
+          >
+            {selectedRace.type}
+          </div>
+
+          {selectedRace.link && (
+            <a
+              href={selectedRace.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: "block",
+                marginTop: 25,
+                padding: 14,
+                background: "linear-gradient(135deg,#ff4d4d,#ff7a00)",
+                color: "white",
+                borderRadius: 10,
+                textDecoration: "none",
+                fontWeight: 700
+              }}
+            >
+              Visit Official Website ↗
+            </a>
+          )}
+        </div>
+      </div>
+    )}
   </>
 )
 }

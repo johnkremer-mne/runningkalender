@@ -14,58 +14,41 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://runningkalender.vercel.app/"),
+  metadataBase: new URL("https://runningkalender.vercel.app"),
 
-title: {
-  default: "Montenegro Running Calendar | Trail, Road & Ultra Races",
-  template: "%s | Montenegro Running Calendar",
-},
+  title: {
+    default: "Montenegro Running Calendar 2027 | Road, Trail & Ultra Races",
+    template: "%s | Montenegro Running Calendar",
+  },
 
-description:
-  "The ultimate Montenegro Running Calendar. Discover trail races, road races, mountain runs, ultras and running events across Montenegro.",
+  description:
+    "Find running races in Montenegro in 2027. Discover road races, half marathons, marathons, trail running events, mountain races and ultramarathons across Montenegro.",
 
-robots: {
-  index: true,
-  follow: true,
-},
+  robots: {
+    index: true,
+    follow: true,
+  },
+
   keywords: [
     "Montenegro Running Calendar",
-    "Montenegro races",
-    "Montenegro trail races",
-    "Montenegro road races",
-    "Montenegro ultra races",
+    "Running Races Montenegro",
+    "Montenegro Race Calendar",
+    "Running Events Montenegro",
+    "Montenegro Trail Running",
+    "Trail Races Montenegro",
+    "Road Races Montenegro",
+    "Half Marathon Montenegro",
+    "Marathon Montenegro",
+    "Ultra Running Montenegro",
+    "Mountain Running Montenegro",
+    "Montenegro Running Events 2027",
     "Balkan Running Calendar",
-    "trail running Montenegro",
-    "running events Montenegro",
-    "marathons Montenegro",
-    "ultra marathon Montenegro",
-    "Durmitor Trail Run",
-    "Bjelasica Trail",
-    "Durmitor Sky Race",
-    "Boka Bay Trail",
-    "Prokletije Trail",
-    "Ostrog Half Marathon",
-    "Podgorica Millennium Run",
-    "One Run Montenegro",
-    "Lovćen Trail Run",
-    "Sinjavina Skyrace",
-    "Berane Run",
-    "Vučje Mountain Run",
-    "Boka Marathon",
-    "Last One Standing Montenegro",
-    "Portonovi New Year's Run",
-    "Kapetanov Trail",
-    "Ultra-maraton Montenegro",
-    "Riverside Run",
-    "Fun Run Gorica",
-    "Croatia Montenegro Trail Challenge",
-    "Peaks of the Balkan",
   ],
 
   openGraph: {
-    title: "Montenegro Running Calendar",
+    title: "Montenegro Running Calendar 2027",
     description:
-      "Find every race in Montenegro: trail, road, ultra and mountain running.",
+      "Discover running races across Montenegro. Find road races, half marathons, marathons, trail races and ultramarathons in one calendar.",
     url: "https://runningkalender.vercel.app/",
     siteName: "Montenegro Running Calendar",
     locale: "en_US",

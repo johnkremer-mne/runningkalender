@@ -445,13 +445,7 @@ return (
   Find trail races, road races, ultra marathons and mountain running events across
   Montenegro. Updated regularly with official race dates and links.
 </p>
-<div style={{
-  maxWidth: 850,
-  margin: "35px auto",
-  padding: 20,
-  lineHeight: 1.8,
-  color: "#444"
-}}>
+ <p style={{ textAlign: "center", color: "#666", maxWidth: 700, margin: "0 auto" }}>
   <h2>Running Races in Montenegro – Complete Race Calendar 2027</h2>
 
   <p>

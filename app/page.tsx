@@ -120,7 +120,7 @@ const handleSend = async () => {
 
   { name: "Herceg Novi Liberation Race", date: "2026-10-25", displayDate: "25 Oct 2026", location: "Herceg Novi", type: "road", distance: "5K", link: "https://api.3hn.live/event/TO26/register" },
 
-  { name: "Podgorica Millennium Run", date: "2026-11-08", displayDate: "8 Nov 2026", location: "Podgorica", type: "road", distance: "5K / 10K / 21K / 42K", link: "https://www.podgorica.run/" },
+  { name: "Podgorica Millennium Run", date: "2027-11-07", displayDate: "7 Nov 2027", location: "Podgorica", type: "road", distance: "5K / 10K / 21K / 42K", link: "https://www.podgorica.run/" },
 
   { name: "Cetinje Liberation Race", date: "2026-11-12", displayDate: "12 Nov 2026", location: "Cetinje", type: "road", distance: "4K", link: "https://www.cetinje.me/cetinje/site_mne/public/index.php/index/artikli?id=3521" },
 
@@ -310,15 +310,58 @@ return (
           </button>
         </div>
 
-        <h1 style={{ fontSize: 42, textAlign: "center" }}>
-           Montenegro Running Kalendar 🏃‍♂️
-        </h1>
+<h1 style={{ fontSize: 42, textAlign: "center" }}>
+  Montenegro Running Calendar 2027 🏃‍♂️
+</h1>
 
      <p style={{ textAlign: "center", color: "#666", maxWidth: 700, margin: "0 auto" }}>
   Find trail races, road races, ultra marathons and mountain running events across
   Montenegro. Updated regularly with official race dates and links.
 </p>
+<div style={{
+  maxWidth: 850,
+  margin: "35px auto",
+  padding: 20,
+  lineHeight: 1.8,
+  color: "#444"
+}}>
+  <h2>Running Races in Montenegro – Complete Race Calendar 2027</h2>
 
+  <p>
+    Looking for running races in Montenegro? Discover the complete
+    Montenegro Running Calendar, featuring road races, trail running
+    events, mountain races, half marathons, marathons and ultramarathons
+    across the country.
+  </p>
+
+  <p>
+    From the coastal roads of the Adriatic to the mountains of Durmitor,
+    Bjelasica, Prokletije and Lovćen, Montenegro offers some of the
+    most spectacular running destinations in the Balkans.
+  </p>
+
+  <p>
+    Whether you are a local runner, an international athlete or visiting
+    Montenegro for a running holiday, this calendar helps you find
+    upcoming races, compare distances and discover running events
+    throughout the year.
+  </p>
+
+  <h3>Explore Running Events in Montenegro</h3>
+
+  <ul>
+    <li>Road running races and 5K, 10K and 21K events</li>
+    <li>Half marathons and marathons</li>
+    <li>Trail running and mountain races</li>
+    <li>Ultra marathons and backyard ultra events</li>
+    <li>Multi-stage trail running events</li>
+  </ul>
+
+  <p>
+    Our calendar is regularly updated with race dates, locations,
+    distances and links to official event registration pages.
+  </p>
+</div>
         {nextRace && (
           <a href={nextRace.link || "#"} target="_blank">
             <div style={{

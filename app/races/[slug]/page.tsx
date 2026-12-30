@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const year = new Date(race.date).getFullYear()
 
   const title =
-    race.name + " " + year + " | Montenegro Running Calendar"
+    race.name + " " + year
 
   const description =
     "Discover " +

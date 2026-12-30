@@ -1,4 +1,4 @@
-```tsx
+
 import { races, getRaceSlug } from "@/lib/races"
 import { notFound } from "next/navigation"
 import type { Metadata } from "next"
@@ -109,4 +109,3 @@ export default async function RacePage({ params }: Props) {
     </main>
   )
 }
-```

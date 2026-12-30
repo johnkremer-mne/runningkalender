@@ -229,7 +229,7 @@ return (
       }}
     />
 
-    <div style={{ background: "#f4f5f7", minHeight: "100vh", padding: 20 }}>
+    <div style={{ background: "#f4f5f7", minHeight: "100vh", padding: 20, color: "#000000" }}>
       <div style={{ maxWidth: 1000, margin: "0 auto" }}>
 
         <div style={{ textAlign: "right" }}>
